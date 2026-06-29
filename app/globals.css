@@ -1,0 +1,68 @@
+/* app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Your custom styles here */
+
+:root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 11, 15, 25;
+    --background-end-rgb: 11, 15, 25;
+    --primary-accent: #f59e0b;
+    --active-accent: #10b981;
+}
+
+body {
+    color: rgb(var(--foreground-rgb));
+    background: rgb(var(--background-start-rgb));
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        sans-serif;
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b0f19;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #4b5563;
+}
+
+/* Glass morphism card style */
+.glass-card {
+    background: rgba(17, 24, 39, 0.4);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(31, 41, 55, 0.6);
+    border-radius: 12px;
+}
+
+/* Gold accent gradient */
+.gold-gradient {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+/* Emerald glow effect */
+.emerald-glow {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+}
