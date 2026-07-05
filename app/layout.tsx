@@ -16,7 +16,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <body className={inter.className}>
                 <div className="flex min-h-screen bg-slate-950">
                     <Sidebar />
-                    <main className="flex-1 ml-16 p-6">{children}</main>
+
+                    <main className="flex-1 ml-55 p-6">{children}</main>
                 </div>
             </body>
         </html>
